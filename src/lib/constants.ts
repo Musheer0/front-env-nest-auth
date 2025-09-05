@@ -1,0 +1,1 @@
+export const be = process.env.AUTH_BACKEND+'/api/auth'
